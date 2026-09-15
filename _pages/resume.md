@@ -5,7 +5,7 @@ permalink: /resume/
 ---
 ## Resume
 
-[Take a look at my official resume]({{ "/assets/Jason Kirkland Resume 2.pdf" | relative_url }}) in PDF format.
+[Take a look at my official resume]({{ "/assets/Jason Kirkland Resume September 2026.pdf" | relative_url }}) in PDF format.
 
 
 **Email:** [jk2754@cornell.edu](mailto:jk2754@cornell.edu) | | | **Phone:** 623 512 7604
@@ -14,85 +14,107 @@ permalink: /resume/
 
 ---
 
-#### Objective
-Motivated and disciplined Mechanical Engineering student and Division I NCAA athlete seeking a Summer 2026 engineering internship. Experienced in balancing a demanding academic workload with 20+ hours per week of football commitments. Brings strong teamwork, leadership, and time-management skills to hands-on engineering environments.
+#### Professional Objective
+
+Mechanical Engineering student at Cornell University with experience spanning manufacturing analytics, mechanical design, finite element analysis, prototyping, testing, and dynamic-system modeling. As a Division I NCAA student-athlete, I bring discipline, accountability, and the ability to perform under demanding schedules. I am seeking full-time mechanical engineering, manufacturing, or operations opportunities beginning in 2027, with particular interest in the automotive and aerospace industries.
 
 ---
 
-#### Projects
-**Multitool Design Project — Cornell Mechanical Design**  
-Designed and prototyped a compact multitool aimed at maximizing drawer space efficiency.  
-  - Led CAD modeling in Fusion 360 and iterative design refinement  
-  - Utilized 3D printing to validate fit, ergonomics, and functional performance  
-  - Contributed to manufacturability decisions and design reviews  
-  - Presented final prototype and design rationale to course staff
- 
-**Instrumented Torque Wrench Design Project — Cornell MAE 3270**
-Designed and analyzed a 3/8-inch drive instrumented torque wrench rated for ±600 in-lbf, integrating hand calculations, materials selection, CAD, and FEM verification.
-  - Performed analytical stress, strain, fatigue, and fracture calculations to size geometry and evaluate candidate materials
-  - Developed a MATLAB/Python script to iterate design parameters and meet strength, crack-growth, and fatigue safety factors
-  - Created the CAD model in Fusion 360 and refined the design to improve strain-gauge sensitivity and stress distribution
-  - Imported the model into ANSYS, conducted FEM analysis with mesh refinement, and compared results to hand-calculation predictions
+#### Engineering Experience
+
+**Engineering Intern — Eaton Corporation**  
+*Asheville, NC | Summer 2026*
+
+- Replaced a manual Excel process with a daily-updating Power BI dashboard tracking more than 91,000 non-stock part orders representing over $42 million in sales exposure
+- Used Power Query, DAX, and conditional formatting to identify material shortages, past-due parts, supplier delays, and production-scheduling risks
+- Improved cross-functional visibility for sales, scheduling, supply-chain, manufacturing, and operations teams
+- Provided manufacturing data that helped validate the business need for additional hiring headcount
+- Standardized an informal sales-engineering onboarding process into a repeatable four-week training progression
+
+---
+
+#### Engineering Projects
+
+**E-Bike Frame Design and Optimization — Cornell Mechanical Engineering**
+
+Redesigned and validated an aluminum e-bike frame for battery integration and top-tube removal.
+
+- Developed a shell-element finite element model in ANSYS
+- Evaluated frame stress and deformation under multiple realistic loading conditions
+- Completed a mesh-convergence study to establish reliable simulation results
+- Performed parametric wall-thickness analysis to evaluate design tradeoffs
+- Maintained a minimum factor of safety of 3 across the evaluated loading conditions
+
+**Instrumented Torque Wrench Design — Cornell MAE 3270**
+
+Designed and analyzed a 3/8-inch-drive instrumented torque wrench rated for ±600 in-lbf.
+
+- Performed analytical stress, strain, fatigue, and fracture calculations to size the wrench geometry and evaluate candidate materials
+- Developed the CAD model in Fusion 360 and refined the geometry to improve strain-gauge sensitivity and stress distribution
+- Conducted finite element analysis in ANSYS, including mesh refinement and principal-stress evaluation
+- Achieved approximately 3% agreement between hand-calculated and finite element deflection
+- Modeled the expected strain-gauge output using a half-bridge circuit configuration
+- Managed CAD development and project milestones while coordinating work around academic and athletic commitments
+
+**RC Car Dynamic Modeling and Controls — Cornell System Dynamics**
+
+Developed a numerical vehicle model for use in controller design and performance analysis.
+
+- Derived coupled differential equations for the motor and longitudinal vehicle dynamics
+- Developed transfer functions from experimental feedback-control data
+- Used MATLAB to analyze system response and support controller development
+- Evaluated proportional-integral speed control, steering feedback, actuator saturation, and integrator windup
+- Compared simulated behavior with experimental RC-car performance
+
+**Compact Multitool Design — Cornell Mechanical Design**
+
+Designed and prototyped a compact multitool intended to improve drawer-space efficiency.
+
+- Led CAD modeling and iterative design refinement in Fusion 360
+- Used 3D printing to evaluate fit, ergonomics, assembly, and functional performance
+- Incorporated prototype-testing results into subsequent design revisions
+- Contributed to design-for-manufacturability decisions and team design reviews
+- Presented the completed prototype and supporting design rationale to course staff
 
 ---
 
 #### Education
-- **Cornell University**  
- - **Cornell University — Ithaca, NY**  
-  *Bachelor of Science, Mechanical Engineering* — Expected **May 2027**  
-  *Business Minor*, Dyson School of Applied Economics & Management  
-  **Relevant Courses:** Statics and Mechanics of Solids, Mechanical Design, Thermodynamics, Python, Dynamics, Fluid Mechanics  
-  **Planned Courses (2025–26):** Mechatronics, System Dynamics, Engineering Materials, Heat Transfer
 
-- **Mountan Ridge Highschool**  
-  GPA: 4.17
-  *High School Diploma*
-  Graduation: May, 2023
+**Cornell University — Ithaca, NY**  
+*Bachelor of Science in Mechanical Engineering — Expected May 2027*  
+*Business Minor*
+
+**Relevant coursework:** Mechanical Design, System Dynamics, Mechatronics, Engineering Materials, Heat Transfer, Thermo-Fluid Mechanics, Dynamics, Thermodynamics, Statics and Mechanics of Solids, and Python Programming
 
 ---
 
-#### Skills
-- **Technical Software:** Fusion 360, ANSYS/Discovery, CAD assembly modeling  
-- **Programming:** Python, MATLAB  
-- **Prototyping:** 3D printing, design iteration, testing  
-- **Engineering Knowledge:** Fluid mechanics, material science, mechanical design principles  
-- **Soft Skills:** Leadership, time management, work ethic, product design, teamwork
+#### Technical Skills
+
+- **Mechanical design:** Fusion 360, SolidWorks, CAD modeling, assemblies, engineering drawings, tolerances, parametric design, and design for manufacturability
+- **Engineering analysis:** ANSYS, finite element analysis, shell modeling, mesh convergence, structural analysis, stress and strain analysis, and material selection
+- **Manufacturing and testing:** 3D printing, prototype assembly, mechanical testing, strain gauges, data acquisition, and mechatronics
+- **Programming and data:** MATLAB, Python, Power BI, Power Query, DAX, Excel, manufacturing analytics, and KPI visualization
+- **Engineering fundamentals:** System dynamics, control systems, heat transfer, thermo-fluid mechanics, materials engineering, and mechanical design
 
 ---
 
-#### Leadership & Experience
-- **Cornell Varsity Football — Student-Athlete** *(2023–Present)*  
-  Balance rigorous engineering curriculum with daily practices, film study, strength training, and weekly travel. Mentor younger players and contribute to team culture and discipline.
+#### Leadership and Service
 
-- **Leadership Council — Mountain Ridge High School Varsity Football** *(2022–2023)*  
-  Selected by coaches to represent players during planning and problem-solving meetings.
+**Cornell Varsity Football — NCAA Division I Student-Athlete**  
+*2023–Present*
 
-- **Lifeguard — Hurricane Harbor Water Park, Peoria, AZ** *(Summer 2023)*  
-  Certified lifeguard responsible for guest safety, emergency response, and ride operations.  
-  Demonstrated focus, accountability, teamwork, and interpersonal skills.
+- Balance Cornell’s mechanical engineering curriculum with more than 20 hours per week of practices, strength training, film study, competition, and travel
+- Mentor younger teammates and contribute to a culture of accountability, preparation, and team performance
+- Apply time management, communication, and composure under pressure across academic, athletic, and engineering environments
 
-- **Boy Scouts of America — Life Scout** *(2013–2022)*  
-  Held multiple leadership roles including Patrol Leader, Assistant Patrol Leader, and Historian.  
-  Served as Den Chief at R-C Camp, mentoring younger scouts.
+**Boy Scouts of America — Life Scout**  
+*2013–2022*
 
-- **Crew Member — Harkins Movie Theatre, Peoria, AZ** *(Summer 2021)*  
-  Worked in concessions, box office, and guest services in a fast-paced environment.
+- Held leadership positions including Patrol Leader, Assistant Patrol Leader, Historian, and Den Chief
+- Mentored younger scouts and developed skills in leadership, teamwork, organization, service, and responsibility
 
----
+**Hurricane Harbor Water Park — Lifeguard**  
+*Peoria, AZ | Summer 2023*
 
-#### Achievements & Certifications
-- **Rank of Life Scout**, Boy Scouts of America  
-- **Certified Lifeguard**, Hurricane Harbor Water Park  
-
----
-
-#### Extracurricular Activities
-- Division I Cornell University Football Team  
-- Boy Scouts of America (Life Scout)  
-
----
-
-#### References
-Available upon request.
-
----
+- Maintained guest safety and responded to incidents in a high-traffic aquatic environment
+- Worked with other lifeguards and operations personnel to enforce safety procedures and support daily park operations
