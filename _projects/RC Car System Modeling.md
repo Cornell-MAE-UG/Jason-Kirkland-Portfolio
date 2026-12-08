@@ -23,3 +23,7 @@ Finally, the system is written in state-space form using two states: motor curre
 ---
 
 [Open full PDF: *RC Car ODE and State-space Analysis*]({{ "/assets/RC Car ODE and State-space Analysis.pdf" | relative_url }})
+
+<a href="{{ '/projects/' | relative_url }}" class="back-arrow">
+  <i class="bi bi-arrow-left-circle-fill" aria-hidden="true"></i> Back to Projects
+</a>

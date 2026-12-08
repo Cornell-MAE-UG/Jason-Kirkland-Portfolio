@@ -135,3 +135,7 @@ This project demonstrated full integration of materials engineering, classical m
 
 
 [Open full Report: *MAE-3270-Wrench-Analysis*]({{ "/assets/MAE-3270-Wrench-Analysis.pdf" | relative_url }})
+
+<a href="{{ '/projects/' | relative_url }}" class="back-arrow">
+  <i class="bi bi-arrow-left-circle-fill" aria-hidden="true"></i> Back to Projects
+</a>

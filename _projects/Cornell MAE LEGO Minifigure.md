@@ -29,3 +29,7 @@ The model was created as a true multi-body assembly, with each component—head,
 This project demonstrates my ability to design real world consumer products rather than static CAD geometry. It reflects clean parametric workflows, articulation based mechanical design, and surface modeling practices commonly used in plastics manufacturing, product design, and mechanical prototyping.
 
 The result is a fully articulated, brand customized minifigure that functions as both a technical CAD study and a professional product visualization asset.
+
+<a href="{{ '/projects/' | relative_url }}" class="back-arrow">
+  <i class="bi bi-arrow-left-circle-fill" aria-hidden="true"></i> Back to Projects
+</a>

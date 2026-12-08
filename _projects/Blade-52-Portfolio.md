@@ -40,3 +40,7 @@ We tested the rotor at 4.50, 4.78, and 5.50 m/s. At each wind speed, we increase
 I presented the design objective and explained what the wind tunnel results meant for the next iteration, including how stall cut the design speed test short. I also helped calculate the initial chord lengths and pitch angles along the blade span, then used those dimensions to build the Blade 52 CAD model in Autodesk Fusion. I also presented our design objective and explained how the stall we observed in the wind tunnel shaped our proposed redesign.
 
 **Tools used by the team** · Autodesk Fusion, wind tunnel, torque brake
+
+<a href="{{ '/projects/' | relative_url }}" class="back-arrow">
+  <i class="bi bi-arrow-left-circle-fill" aria-hidden="true"></i> Back to Projects
+</a>

@@ -28,3 +28,7 @@ The entire tool was modeled parametrically in Autodesk Fusion 360, allowing key 
 This project demonstrates mechanical design thinking, tolerance aware modeling, and manufacturability focused CAD workflows. It highlights the balance between strength, usability, and material efficiency that defines effective product engineering.
 
 The multitool wrench reflects real world engineering constraints and illustrates how parametric modeling can be leveraged to create adaptable, production ready mechanical systems rather than single use CAD parts.
+
+<a href="{{ '/projects/' | relative_url }}" class="back-arrow">
+  <i class="bi bi-arrow-left-circle-fill" aria-hidden="true"></i> Back to Projects
+</a>

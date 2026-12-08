@@ -44,3 +44,7 @@ If I redesigned the robot, I would increase the wheel size to improve speed and 
 ---
 
 [Open full PDF: *Mechatronics Cube-Collecting Robot Final Report*]({{ "/assets/Mechatronics Final Report.pdf" | relative_url }})
+
+<a href="{{ '/projects/' | relative_url }}" class="back-arrow">
+  <i class="bi bi-arrow-left-circle-fill" aria-hidden="true"></i> Back to Projects
+</a>
