@@ -6,9 +6,6 @@ permalink: /projects/Wind-Turbine-Blade-Design/
 image: assets/images/Blade_52_clipart.png
 ---
 
-![blade 52 clipart]({{ "/assets/images/Blade_52_clipart.png" | relative_url }}){: style="width: 550px"}
-
-
 # Blade 52 | Wind Turbine Blade Design
 
 *Cornell University · MAE 4272 · Fall 2026*
