@@ -1,3 +1,11 @@
+---
+layout: default
+title: "Wind Turbine Blade Design"
+subtitle: "MAE 4272 · Fluids and Heat Transfer Lab"
+permalink: /projects/Wind-Turbine-Blade-Design/
+image: assets/images/Blade_52_clipart.png
+---
+
 # Blade 52 | Wind Turbine Blade Design
 
 *Cornell University · MAE 4272 · Fall 2026*
