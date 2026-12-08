@@ -3,16 +3,20 @@ layout: default
 title: "Engineering Ethics in the Boeing 737 MAX"
 subtitle: "MAE 4300 · Engineers and Society"
 permalink: /projects/737-max-engineering-ethics/
-image: assets/images/737-max-engineering-ethics.png
+image: assets/images/assets/images/737_max.jpg
 ---
 
 # {{ page.title }}
+
+
+![737 max plane image]({{ "/assets/images/737_max.jpg" | relative_url }}){: style="width: 550px"}
+
 
 ##### The Decision Before Entry Into Service
 
 **Should Boeing and the FAA have required MCAS-specific simulator training before the 737 MAX entered service, even if it raised costs for airlines?** Yes. If the safety assessment depended on pilots recognizing and responding to a malfunction, Boeing and the FAA needed to show that crews could do so under realistic conditions.
 
-The original Maneuvering Characteristics Augmentation System (MCAS) relied on one angle-of-attack sensor at a time. An erroneous reading could trigger repeated nose-down trim commands. After the Lion Air and Ethiopian Airlines crashes, which killed 346 people, the NTSB found that crew responses differed from those assumed in the original safety assessment [1, 2].
+The original Maneuvering Characteristics Augmentation System (MCAS) relied on one angle of attack sensor at a time. An erroneous reading could trigger repeated nose down trim commands. After the Lion Air and Ethiopian Airlines crashes, which killed 346 people, the NTSB found that crew responses differed from those assumed in the original safety assessment [1, 2].
 
 ##### Who Made the Decisions and Who Bore the Risk?
 
@@ -20,11 +24,11 @@ Boeing designed MCAS and developed training materials, while the FAA held certif
 
 ##### What Simulator Training Needed to Demonstrate
 
-Crews should have practiced recognizing unintended trim amid simultaneous cockpit alerts and recovering in the time available. ASME Canon 1 puts public safety first, Canon 2 supports involving qualified flight-controls and human-factors specialists, and Canon 4 requires engineers to manage conflicts of interest [4]. Keeping costs low was a legitimate goal. Acceptable risk required both realistic evidence of crew performance and design safeguards that limited the consequences of an erroneous sensor input. For example, a simulator evaluation could give crews the conflicting indications and unexpected trim commands together, then measure how long it takes them to identify the problem and recover. If crews repeatedly struggled, Boeing would have grounds to revise the alerts, procedures, or system design and test the revised configuration again [1].
+Crews should have practiced recognizing unintended trim amid simultaneous cockpit alerts and recovering in the time available. ASME Canon 1 puts public safety first, Canon 2 supports involving qualified flight controls and human factors specialists, and Canon 4 requires engineers to manage conflicts of interest [4]. Keeping costs low was a legitimate goal. Acceptable risk required both realistic evidence of crew performance and design safeguards that limited the consequences of an erroneous sensor input. For example, a simulator evaluation could give crews the conflicting indications and unexpected trim commands together, then measure how long it takes them to identify the problem and recover. If crews repeatedly struggled, Boeing would have grounds to revise the alerts, procedures, or system design and test the revised configuration again [1].
 
 ##### What Should Happen After an Engineer Reports a Hazard?
 
-Boeing managers should have protected engineers who raised concerns in good faith and sent unresolved hazards to independent reviewers. Executives should have given those reviewers authority to pause internal sign-off until the safety concern was addressed. The FAA retained the final certification decision. Canon 7 also calls for objectivity and truthfulness in public statements about safety [4]. An independent review should record the failure scenario, the evidence supporting the engineer’s concern, and the tests or design changes needed to close it. That record would make it clear who owned the decision and give regulators a basis for checking it.
+Boeing managers should have protected engineers who raised concerns in good faith and sent unresolved hazards to independent reviewers. Executives should have given those reviewers authority to pause internal sign off until the safety concern was addressed. The FAA retained the final certification decision. Canon 7 also calls for objectivity and truthfulness in public statements about safety [4]. An independent review should record the failure scenario, the evidence supporting the engineer’s concern, and the tests or design changes needed to close it. That record would make it clear who owned the decision and give regulators a basis for checking it.
 
 ##### Practical Constraints and Prevention
 
@@ -36,7 +40,7 @@ The Luegenbiehl framework connects barriers to preventive actions [5].
 
 ##### What I Would Require Before Approval
 
-I would require MCAS-specific simulator training for the original configuration and hold approval until the design vulnerability and assumptions about pilot response were addressed. Protected reporting and independent review would give unresolved concerns a clear path to someone who could act.
+I would require MCAS specific simulator training for the original configuration and hold approval until the design vulnerability and assumptions about pilot response were addressed. Protected reporting and independent review would give unresolved concerns a clear path to someone who could act.
 
 ##### References
 
