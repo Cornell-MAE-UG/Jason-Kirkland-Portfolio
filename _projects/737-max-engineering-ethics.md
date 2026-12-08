@@ -3,7 +3,7 @@ layout: default
 title: "Engineering Ethics in the Boeing 737 MAX"
 subtitle: "MAE 4300 · Engineers and Society"
 permalink: /projects/737-max-engineering-ethics/
-image: assets/images/assets/images/737_max.jpg
+image: assets/images/737_max.jpg
 ---
 
 # {{ page.title }}
